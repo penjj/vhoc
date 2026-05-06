@@ -25,7 +25,7 @@ export function withRender<
     render: (
       Component: T,
       props: ComponentExposed<T>,
-      context: SetupContext
+      context: SetupContext,
     ) => VNode,
   ) => {
     return createWrapper(Component, {
